@@ -10,8 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasbento-dev/)
 &nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/lucas.sdbento/)
-&nbsp;
 ![WorldSkills](https://img.shields.io/badge/WorldSkills-Categoria_09-003087?style=flat-square)
 
 </div>
